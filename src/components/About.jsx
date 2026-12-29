@@ -29,7 +29,7 @@ const stats = [
   },
   {
     icon: <FolderOpenIcon className="neon-blue-icon" fontSize="large" />,
-    value: "15+",
+    value: "20+",
     label: "Projects Completed",
   },
   {
